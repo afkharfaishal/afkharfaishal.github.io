@@ -915,7 +915,7 @@ p + .sub-head, ul + .sub-head { margin-top: 1.75rem; }
 /* ---------- Motion ---------- */
 
 @media (prefers-reduced-motion: no-preference) {
-  .hero-grid { animation: arrive 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
   @keyframes arrive {
     from { opacity: 0; transform: translateY(12px); }
     to { opacity: 1; transform: none; }
@@ -937,4 +937,67 @@ p + .sub-head, ul + .sub-head { margin-top: 1.75rem; }
 @media (max-width: 34rem) {
   .meta-rule { display: none; }
   .hero-grid { margin-top: 1.5rem; }
+}
+
+/* ---------- Motion: scroll reveal, hover, active nav ---------- */
+
+.nav-links a { position: relative; }
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--yellow);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.nav-links a.is-active { color: var(--white); }
+.nav-links a.is-active::after,
+.nav-links a:hover::after { transform: scaleX(1); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .js-reveal .section-head,
+  .js-reveal .prose,
+  .js-reveal .card,
+  .js-reveal .research,
+  .js-reveal .col,
+  .js-reveal .tl-item,
+  .js-reveal .award-list li,
+  .js-reveal .skills > div,
+  .js-reveal .lang-list li,
+  .js-reveal .closing,
+  .js-reveal .contact-list li,
+  .js-reveal .fact {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms),
+      transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms);
+  }
+  .js-reveal .is-in { opacity: 1 !important; transform: none !important; }
+
+  .js-reveal .ghost { transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 1.2s ease; }
+  .js-reveal .section-head:not(.is-in) .ghost { opacity: 0; transform: translate(3rem, -50%); }
+
+  .fact, .lang-list li, .chips li, .award-list li::after, .portrait-frame {
+    transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+  }
+  .js-reveal .fact.is-in:hover, .js-reveal .lang-list li.is-in:hover { transform: translateY(-4px) !important; }
+  .chips li:hover { border-color: var(--yellow); color: var(--yellow); transform: translateY(-2px); }
+  .award-list li:hover::after { transform: rotate(45deg); background: var(--yellow); color: var(--black); }
+  .portrait:hover .portrait-frame { transform: translateY(-6px) rotate(-1deg); }
+  .btn:hover { transform: translateY(-2px); }
+
+  .hero .pill, .hero h1, .hero .headline, .hero .location, .hero .intro, .hero .actions, .hero .portrait {
+    animation: arrive 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .hero h1 { animation-delay: 0.08s; }
+  .hero .headline { animation-delay: 0.16s; }
+  .hero .location { animation-delay: 0.22s; }
+  .hero .intro { animation-delay: 0.28s; }
+  .hero .actions { animation-delay: 0.34s; }
+  .hero .portrait { animation-delay: 0.2s; }
 }
