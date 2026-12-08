@@ -24,8 +24,6 @@
     if (el) navObs.observe(el);
   });
 
-  if (reduce) return;
-
   // Reveal on scroll
   var selector = [
     '.section-head', '.prose', '.card', '.research', '.col', '.tl-item',
