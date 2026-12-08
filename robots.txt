@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afkharfaishal.github.io/sitemap.xml
