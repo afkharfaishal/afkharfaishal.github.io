@@ -29,6 +29,8 @@ Kirim pesan seperti: *"Tambahkan pengalaman baru di portfolio: [jabatan], [organ
 | Mau mengubah | Cari teks ini |
 |---|---|
 | Intro di atas | `class="intro"` |
+| Tulisan cari magang | `class="seeking"` |
+| File CV (tombol Download CV) | `assets/Afkhar_Faishal_CV.pdf` |
 | 4 angka di bawah foto | `class="facts-strip"` |
 | About | `<!-- 01 About -->` |
 | Video di bagian About | `class="reel"` (file: `assets/this-is-afkhar.mp4`) |
