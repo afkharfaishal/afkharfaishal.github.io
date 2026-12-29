@@ -8,6 +8,29 @@
   var map = {};
   links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
 
+  // Menu button on small screens
+  var toggle = document.querySelector('.nav-toggle');
+  var menu = document.getElementById('nav-links');
+  if (toggle && menu) {
+    var setMenu = function (open) {
+      menu.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.querySelector('.nav-toggle-label').textContent = open ? 'Close' : 'Menu';
+    };
+    root.classList.add('js-nav');
+    toggle.hidden = false;
+    toggle.addEventListener('click', function () {
+      setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+    });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.site-header')) setMenu(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setMenu(false); toggle.focus(); }
+    });
+  }
+
   if (!('IntersectionObserver' in window)) return;
 
   var navObs = new IntersectionObserver(function (entries) {

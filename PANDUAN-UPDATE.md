@@ -37,6 +37,8 @@ Kirim pesan seperti: *"Tambahkan pengalaman baru di portfolio: [jabatan], [organ
 | MUBES & organisasi | `<!-- 04 Leadership -->` |
 | Pendidikan | `<!-- 05 Education -->` |
 | Penghargaan & sertifikat | `<!-- 06 Awards -->` |
+| Galeri foto sertifikat | `class="proof-grid"` (file di `assets/certificates/`) |
+| Link POGACA dan CHUROS | `class="work-links"` |
 | Skill & bahasa | `<!-- 07 Skills -->` |
 | Kontak | `<!-- 08 Contact -->` |
 

@@ -34,10 +34,10 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400;100,600;125,700;125,800&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap">
   <link rel="preload" as="image" href="assets/afkhar-faishal.jpg">
-  <link rel="stylesheet" href="style.css?v=5">
-  <script src="script.js?v=3" defer></script>
+  <link rel="stylesheet" href="style.css?v=6">
+  <script src="script.js?v=4" defer></script>
 
   <script type="application/ld+json">
   {
@@ -77,7 +77,11 @@
   <header class="site-header">
     <nav class="wrap nav" aria-label="Main">
       <a class="nav-brand" href="#top">AF<span class="visually-hidden"> (Afkhar Faishal, back to top)</span></a>
-      <div class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <div class="nav-links" id="nav-links">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#research">Research</a>
@@ -102,7 +106,7 @@
             <h1 id="name">Afkhar <span class="line2">Faishal</span></h1>
             <p class="headline">Tourism &amp; Hospitality<span class="dot" aria-hidden="true">·</span><span class="visually-hidden">, </span>Guest Experience<span class="dot" aria-hidden="true">·</span><span class="visually-hidden">, </span>Communication</p>
             <p class="location">Kırklareli, Türkiye</p>
-            <p class="intro">Afkhar Faishal is a Tourism Management student at Kırklareli University with front office and concierge experience at The Dharmawangsa Jakarta, a luxury hotel. Originally from Indonesia, he pairs a vocational hospitality background with research on how tourism education meets real hotel practice.</p>
+            <p class="intro">Tourism Management student from Indonesia, now at Kırklareli University, with front office and concierge experience at The Dharmawangsa Jakarta, a luxury hotel.</p>
             <div class="actions">
               <a class="btn btn-primary" href="mailto:faishalafkhar@gmail.com">Email me <span class="arrow" aria-hidden="true">&#8599;</span></a>
               <a class="btn btn-ghost" href="https://www.linkedin.com/in/afkhar-faishal" rel="me noopener" target="_blank">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
@@ -137,8 +141,10 @@
         </div>
         <div class="about-grid">
           <div class="prose">
-            <p>Afkhar Faishal is a Tourism Management undergraduate at Kırklareli University in Türkiye, with a vocational background in Hotel Hospitality from SMK Negeri 1 Depok. During a six-month internship at The Dharmawangsa Jakarta he worked across Front Office, Concierge and Bellboy duties, including supporting VIP guest handling alongside senior colleagues.</p>
-            <p>In 2026 he carried out independent research on the gap between theory and practical skills in hospitality curricula and presented it at SIMIT 2026. He is active in student organizations, media and broadcasting, and chaired the MUBES 2026 Organizing Committee at PPI Kırklareli. His interests are international hospitality, tourism development, guest experience, communication and community engagement.</p>
+            <p>Afkhar Faishal is a Tourism Management undergraduate at Kırklareli University in Türkiye, with a vocational background in Hotel Hospitality from SMK Negeri 1 Depok.</p>
+            <p>During a six-month internship at The Dharmawangsa Jakarta he worked across Front Office, Concierge and Bellboy duties. He also supported VIP guest handling alongside senior colleagues.</p>
+            <p>In 2026 he carried out independent research on the gap between theory and practical skills in hospitality curricula, and presented it at SIMIT 2026.</p>
+            <p>He is active in student organizations, media and broadcasting, and chaired the MUBES 2026 Organizing Committee at PPI Kırklareli.</p>
           </div>
           <figure class="reel">
             <video controls playsinline preload="none" width="720" height="1280" poster="assets/this-is-afkhar-poster.jpg" aria-label="Video: This is Afkhar">
@@ -271,7 +277,12 @@
             <span class="tl-when">Oct 2026 – present</span>
             <h3>Broadcaster</h3>
             <p class="tl-org">Radio PPI Turki</p>
-            <p>Hosts CHUROS, Instagram Live discussions on topics such as student finance and saving money, and co-produces POGACA, a podcast on Indonesian students' life and cultural adaptation in Türkiye.</p>
+            <p>Hosts CHUROS, Instagram Live discussions on topics such as student finance and saving money.</p>
+            <p>Co-produces POGACA, a podcast on Indonesian students' life and cultural adaptation in Türkiye.</p>
+            <ul class="work-links">
+              <li><a href="https://open.spotify.com/episode/1LILeiA4BfjfvRZGyluSPZ" target="_blank" rel="noopener">Listen to POGACA on Spotify<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              <li><a href="https://www.instagram.com/reel/DfKYwWZjRnp/" target="_blank" rel="noopener">Watch CHUROS on Instagram<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            </ul>
           </li>
           <li class="tl-item">
             <span class="tl-when">Nov 2026 – present</span>
@@ -361,7 +372,6 @@
             <ul class="award-list">
               <li><span>Certificate of Appreciation<span class="sub">MUBES 2026 Organizing Committee</span></span></li>
               <li><span>Certificate of Appreciation<span class="sub">Turkish Poetry and Song Listening Event</span></span></li>
-              <li><span>Certificate of Presentation<span class="sub">SIMIT 2026</span></span></li>
             </ul>
           </div>
           <div>
@@ -369,7 +379,7 @@
             <ul class="award-list">
               <li><span>TOEIC</span></li>
               <li><span>KKNI Level II, Front Office</span></li>
-              <li><span>TÖMER Turkish Language Certificate</span></li>
+              <li><span>Turkish, B2 level<span class="sub">Kırklareli University TÖMER · <span class="yr">2026</span> · <a href="https://tomer.klu.edu.tr/Sayfalar/44418-ogrencilerimizin-dikkatine-4-kur-donemi-b1-b2-kur-sonu-sinavi-kss-sonuclari-aciklanmistir.klu" target="_blank" rel="noopener">exam results<span class="visually-hidden"> (in Turkish, opens in a new tab)</span></a></span></span></li>
             </ul>
           </div>
         </div>
