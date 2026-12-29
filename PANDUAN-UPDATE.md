@@ -31,6 +31,7 @@ Kirim pesan seperti: *"Tambahkan pengalaman baru di portfolio: [jabatan], [organ
 | Intro di atas | `class="intro"` |
 | 4 angka di bawah foto | `class="facts-strip"` |
 | About | `<!-- 01 About -->` |
+| Video di bagian About | `class="reel"` (file: `assets/this-is-afkhar.mp4`) |
 | Pengalaman kerja/magang | `<!-- 02 Experience -->` |
 | Riset | `<!-- 03 Research -->` |
 | MUBES & organisasi | `<!-- 04 Leadership -->` |
