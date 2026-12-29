@@ -796,6 +796,27 @@ p + .sub-head, ul + .sub-head { margin-top: 1.75rem; }
 .award-list .sub { display: block; font-weight: 400; font-size: 0.9375rem; color: var(--muted); margin-top: 0.15rem; }
 .award-list .yr { color: var(--yellow); font-weight: 700; }
 
+.proof { margin-top: 3.5rem; }
+.proof-grid { display: grid; gap: 1.5rem; list-style: none; margin: 1.25rem 0 0; padding: 0; }
+@media (min-width: 36rem) { .proof-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 64rem) { .proof-grid { grid-template-columns: repeat(4, 1fr); } }
+.proof-grid a { display: block; color: var(--white); text-decoration: none; line-height: 1.4; }
+.proof-grid img {
+  width: 100%;
+  aspect-ratio: 7 / 5;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  margin-bottom: 0.8rem;
+}
+.proof-grid a:hover img, .proof-grid a:focus-visible img { border-color: var(--yellow); }
+.proof-title { display: block; font-weight: 600; }
+.proof-grid a:hover .proof-title { color: var(--yellow); }
+.proof-grid .sub { display: block; font-size: 0.9375rem; color: var(--muted); }
+.proof-grid .yr { color: var(--yellow); font-weight: 700; }
+.proof-note { margin-top: 1.25rem; font-size: 0.9375rem; color: var(--muted); }
+
 /* ---------- Skills ---------- */
 
 .skills { display: grid; gap: 2.25rem 3rem; }
