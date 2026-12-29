@@ -882,7 +882,7 @@ p + .sub-head, ul + .sub-head { margin-top: 1.75rem; }
 .proof { margin-top: 3.5rem; }
 .proof-grid { display: grid; gap: 1.5rem; list-style: none; margin: 1.25rem 0 0; padding: 0; }
 @media (min-width: 36rem) { .proof-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 64rem) { .proof-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 64rem) { .proof-grid { grid-template-columns: repeat(3, 1fr); } }
 .proof-grid a { display: block; color: var(--white); text-decoration: none; line-height: 1.4; }
 .proof-grid img {
   width: 100%;
