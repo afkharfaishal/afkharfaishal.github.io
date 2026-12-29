@@ -788,6 +788,15 @@ p + .sub-head, ul + .sub-head { margin-top: 1.75rem; }
 .work-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; margin-top: 0.9rem; }
 .work-links a { font-weight: 600; font-size: 0.9375rem; }
 
+/* ---------- Photos ---------- */
+
+.photos { display: grid; gap: 1.5rem; margin-top: 2.5rem; }
+@media (min-width: 40rem) { .photos-2 { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 52rem) { .photos-3 { grid-template-columns: repeat(3, 1fr); } }
+.photos figure { margin: 0; }
+.photos img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
+.photos figcaption { margin-top: 0.7rem; font-size: 0.9375rem; line-height: 1.45; color: var(--muted); }
+
 /* ---------- Education ---------- */
 
 .two-col { display: grid; gap: 1.25rem; }
