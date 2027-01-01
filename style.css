@@ -157,7 +157,7 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
 }
 
 .nav-brand { display: block; flex-shrink: 0; }
-.nav-brand img { display: block; width: 2.75rem; height: 2.75rem; }
+.nav-brand img { display: block; width: auto; height: 1.875rem; }
 
 .nav-links {
   display: flex;
